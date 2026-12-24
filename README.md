@@ -8,7 +8,7 @@ Available for NeoForge, Forge and Fabric.
 
 ## Features
 
-- **Place any block item.** Full blocks, slabs, stairs, torches, doors, beds, rails, carpets and every other item that places a block.
+- **Place any block item.** Full blocks, slabs, stairs, torches, doors, beds, rails, moss carpets and every other item that places a block.
 - **Plant crops and saplings.** Wheat seeds, carrots, potatoes, beetroot seeds, saplings, flowers and other plants are placed where they can grow.
 - **Keep what cannot be placed.** If the block cannot go in front, the item stays in the dispenser instead of being thrown out.
 - **Vanilla handlers stay.** Items that already do something special in a dispenser keep doing it.
@@ -27,7 +27,7 @@ Point a **vanilla dispenser** at the space where the block should go and give it
 What stays vanilla:
 
 - **Droppers** keep their normal transfer and ejection behavior.
-- **Items with their own dispenser action** keep it: shulker boxes, carved pumpkins, skulls, TNT, chests (for donkeys and llamas), buckets, bone meal, glowstone for respawn anchors and so on.
+- **Items with their own dispenser action** keep it: shulker boxes, carved pumpkins, skulls, TNT, chests (for donkeys and llamas), dyed carpets (for llamas), buckets, bone meal, glowstone for respawn anchors and so on.
 - **Items that do not place a block** (spawn eggs, tools, food) are thrown out as before.
 - **Command blocks, structure blocks and jigsaw blocks** are thrown out as before, since a dispenser has no operator rights.
 - **Excluded blocks** from the config are thrown out as before.
