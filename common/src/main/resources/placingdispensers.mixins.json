@@ -4,8 +4,7 @@
   "package": "io.github.emberbocor.placingdispensers.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "DefaultDispenseItemBehaviorMixin",
-    "DispenserBlockAccessor"
+    "DispenserBlockMixin"
   ],
   "injectors": {
     "defaultRequire": 1
