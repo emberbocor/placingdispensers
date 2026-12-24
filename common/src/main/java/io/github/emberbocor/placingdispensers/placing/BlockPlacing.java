@@ -42,7 +42,13 @@ public final class BlockPlacing {
         }
         Direction face = level.isEmptyBlock(pos.below()) ? direction : Direction.UP;
         try {
-            return item.place(new DirectionalPlaceContext(level, pos, direction, stack, face)).consumesAction();
+            return item.place(new DirectionalPlaceContext(level, pos, direction, stack, face) {
+                // Vanilla asks the player here, and there is none.
+                @Override
+                public Direction getNearestLookingVerticalDirection() {
+                    return Direction.DOWN;
+                }
+            }).consumesAction();
         } catch (Exception e) {
             PlacingDispensers.LOGGER.error("Error trying to place {} at {}", stack, pos, e);
             return false;
